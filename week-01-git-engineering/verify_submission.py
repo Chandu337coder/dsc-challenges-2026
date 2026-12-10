@@ -1,7 +1,7 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-verify_submission.py — Automated Sprint Self-Grader for Week 1
-Data Science Club (DSC KLE) — KLE Technological University
+verify_submission.py â€” Automated Sprint Self-Grader for Week 1
+Data Science Club (DSC KLE) â€” KLE Technological University
 
 Run this script locally inside your week-01-git-engineering/ folder:
     python verify_submission.py
@@ -312,7 +312,7 @@ def main():
         print("  1. git add .")
         print("  2. git commit -m \"feat(week01): complete git and python challenges\"")
         print("  3. git push origin main")
-        print("  4. Submit your GitHub link on DSC Nexus (https://dsc-nexus-app-production.up.railway.app)")
+        print("  4. Submit your GitHub link on DSC Nexus (https://dsc-nexus.onrender.com)")
     else:
         print(f"{C_BOLD}{C_YELLOW}[ATTENTION] READINESS SCORE: {passed_checks}/{total_checks} ({pct}%){C_RESET}")
         print(f"{C_YELLOW}Review recommendations above. Solve pending tasks in exercises.py or git setup.{C_RESET}")

@@ -1,7 +1,7 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-verify_submission.py — Automated Sprint Self-Grader for Week 3
-Data Science Club (DSC KLE) — KLE Technological University
+verify_submission.py â€” Automated Sprint Self-Grader for Week 3
+Data Science Club (DSC KLE) â€” KLE Technological University
 
 Run this script locally inside your week-03-pandas-wrangling/ folder:
     python verify_submission.py
@@ -186,14 +186,14 @@ def main():
     print(f"{C_BOLD}{C_CYAN}----------------------------------------------------------------{C_RESET}")
 
     if passed_checks == total_checks:
-        print(f"\n{C_BOLD}{C_GREEN}🌟 ALL CHECKS PASSED PERFECTLY! 🌟{C_RESET}")
+        print(f"\n{C_BOLD}{C_GREEN}ðŸŒŸ ALL CHECKS PASSED PERFECTLY! ðŸŒŸ{C_RESET}")
         print("Your Week 3 sprint challenge is ready for submission.")
         print(f"\n{C_BOLD}Final steps to submit:{C_RESET}")
         print("  1. git add .")
         print('  2. git commit -m "feat(week03): complete production pandas wrangling pipeline"')
         print("  3. git push origin main")
         print("  4. Submit your GitHub fork URL on DSC Nexus:")
-        print("     https://dsc-nexus-app-production.up.railway.app (/modules -> Week 3)\n")
+        print("     https://dsc-nexus.onrender.com (/modules -> Week 3)\n")
     else:
         print(f"\n{C_YELLOW}[!] {total_checks - passed_checks} check(s) remaining.{C_RESET}")
         print("Complete the TODOs in wrangling_tasks.py and run 'python verify_submission.py' again.\n")

@@ -1,7 +1,7 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-verify_submission.py — Automated Sprint Self-Grader for Week 2
-Data Science Club (DSC KLE) — KLE Technological University
+verify_submission.py â€” Automated Sprint Self-Grader for Week 2
+Data Science Club (DSC KLE) â€” KLE Technological University
 
 Run this script locally inside your week-02-numpy-vectorization/ folder:
     python verify_submission.py
@@ -201,14 +201,14 @@ def main():
     print(f"{C_BOLD}{C_CYAN}----------------------------------------------------------------{C_RESET}")
 
     if passed_checks == total_checks:
-        print(f"\n{C_BOLD}{C_GREEN}🌟 ALL CHECKS PASSED PERFECTLY! 🌟{C_RESET}")
+        print(f"\n{C_BOLD}{C_GREEN}ðŸŒŸ ALL CHECKS PASSED PERFECTLY! ðŸŒŸ{C_RESET}")
         print("Your Week 2 sprint challenge is ready for submission.")
         print(f"\n{C_BOLD}Final steps to submit:{C_RESET}")
         print("  1. git add .")
         print('  2. git commit -m "feat(week02): complete high-performance numpy kernels"')
         print("  3. git push origin main")
         print("  4. Submit your GitHub fork URL on DSC Nexus:")
-        print("     https://dsc-nexus-app-production.up.railway.app (/modules -> Week 2)\n")
+        print("     https://dsc-nexus.onrender.com (/modules -> Week 2)\n")
     else:
         print(f"\n{C_YELLOW}[!] {total_checks - passed_checks} check(s) remaining.{C_RESET}")
         print("Complete the TODOs in vectorized_ops.py and run 'python verify_submission.py' again.\n")

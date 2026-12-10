@@ -1,12 +1,12 @@
-# 🐼 Week 3 Sprint Challenge: Production Data Wrangling with Pandas at Scale
+﻿# ðŸ¼ Week 3 Sprint Challenge: Production Data Wrangling with Pandas at Scale
 > **Track**: Credit Track (2nd Year) & Growth Track (1st Year)  
-> **Sprint Period**: Monday, November 30, 2026 – Monday, December 14, 2026  
+> **Sprint Period**: Monday, November 30, 2026 â€“ Monday, December 14, 2026  
 > **Deadline**: Monday, December 14, 2026 @ 11:59 PM IST  
-> **Submission Platform**: [DSC Nexus](https://dsc-nexus-app-production.up.railway.app) (`/modules` → Week 3)
+> **Submission Platform**: [DSC Nexus](https://dsc-nexus.onrender.com) (`/modules` â†’ Week 3)
 
 ---
 
-## 🎯 Learning Objectives
+## ðŸŽ¯ Learning Objectives
 1. **Memory Profiling & Downcasting**: Understand categorical encodings and numerical precision downcasting (`float64` $\to$ `float32`, `int64` $\to$ `int16`) to compress large datasets by 40%+ in memory.
 2. **Production Data Cleaning**: Safely handle real-world dirty data: duplicate records, mixed datetime formats, and uppercase normalization without breaking data pipelines.
 3. **Groupby-Aware Imputation**: Prevent data leakage by performing stateful, grouped imputations (forward-filling time-series per device and computing group medians).
@@ -14,7 +14,7 @@
 
 ---
 
-## 📋 Hands-On Challenge Tasks
+## ðŸ“‹ Hands-On Challenge Tasks
 
 ### Task 1: Memory Optimization (`optimize_memory`)
 - Downcast `float64` columns (`'temperature'`, `'voltage'`) to `'float32'`.
@@ -40,7 +40,7 @@
 
 ---
 
-## 🛠️ How to Test Your Work
+## ðŸ› ï¸ How to Test Your Work
 
 ### Option A: Interactive Visual Self-Grader (Recommended)
 ```bash
@@ -55,7 +55,7 @@ pytest test_wrangling.py -v
 
 ---
 
-## 🚀 How to Submit
+## ðŸš€ How to Submit
 
 ```bash
 # 1. Stage and commit your work
@@ -66,12 +66,12 @@ git commit -m "feat(week03): complete production pandas wrangling pipeline"
 git push origin main
 
 # 3. Submit your GitHub repository URL on DSC Nexus
-# https://dsc-nexus-app-production.up.railway.app
+# https://dsc-nexus.onrender.com
 ```
 
 ---
 
-## 💡 Recommended Learning Sources
+## ðŸ’¡ Recommended Learning Sources
 - **Keith Galli (freeCodeCamp)**: [Pandas Data Science Tutorial](https://www.youtube.com/watch?v=vmEHCJofslg)
 - **Corey Schafer**: [Pandas Playlist (Grouping, Aggregating, Cleaning)](https://www.youtube.com/watch?v=zyGfEC3JGEA&list=PL-osiE80TeTsWRelnMwandwnSX7LnKr88)
 - **Official Docs**: [Modern Pandas & Performance Best Practices](https://pandas.pydata.org/pandas-docs/stable/user_guide/scale.html)

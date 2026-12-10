@@ -1,34 +1,34 @@
-# 🌿 Week 1 Sprint Challenge: Modern Git Engineering & Python Fundamentals
+﻿# ðŸŒ¿ Week 1 Sprint Challenge: Modern Git Engineering & Python Fundamentals
 > **Track**: Credit Track (2nd Year) & Growth Track (1st Year)  
 > **Deadline**: Sunday, November 22, 2026 @ 11:59 PM IST  
-> **Submission Platform**: DSC Nexus (`/modules` → Week 1)
+> **Submission Platform**: DSC Nexus (`/modules` â†’ Week 1)
 
 ---
 
-## 🎯 Learning Objectives
+## ðŸŽ¯ Learning Objectives
 1. **Git CLI Mastery**: Configure your terminal identity, build an industry-standard Data Science project layout, and practice branching & conventional commits.
 2. **Core Python Fundamentals**: Solidify control flow (`if`/`else`, `try`/`except`), collections (`set`, `dict`, list comprehensions), standard file I/O (`csv`, `json`), and object-oriented programming (`class`).
 3. **Automated Verification**: Pass the automated local self-grader (`python verify_submission.py`) covering all 10 checks.
 
 ---
 
-## 📁 Files in This Folder
+## ðŸ“ Files in This Folder
 ```
 week-01-git-engineering/
-├── README.md               ← Complete challenge guide
-├── verify_submission.py    ← Local automated self-grader (checks all 10 tasks)
-├── exercises.py            ← Complete Python fundamentals tasks here
-├── sample_cohort.csv       ← Sample dataset for Task 7 (File I/O)
-├── .gitignore              ← Production gitignore rules
-├── data/raw/.gitkeep       ← Raw dataset folder
-├── notebooks/.gitkeep      ← Exploration notebooks
-└── src/
-    └── fetch_metadata.py   ← Environment diagnostic script
+â”œâ”€â”€ README.md               â† Complete challenge guide
+â”œâ”€â”€ verify_submission.py    â† Local automated self-grader (checks all 10 tasks)
+â”œâ”€â”€ exercises.py            â† Complete Python fundamentals tasks here
+â”œâ”€â”€ sample_cohort.csv       â† Sample dataset for Task 7 (File I/O)
+â”œâ”€â”€ .gitignore              â† Production gitignore rules
+â”œâ”€â”€ data/raw/.gitkeep       â† Raw dataset folder
+â”œâ”€â”€ notebooks/.gitkeep      â† Exploration notebooks
+â””â”€â”€ src/
+    â””â”€â”€ fetch_metadata.py   â† Environment diagnostic script
 ```
 
 ---
 
-## 📋 Part 1: Git & GitHub Engineering Tasks
+## ðŸ“‹ Part 1: Git & GitHub Engineering Tasks
 
 ### Task 1: Terminal Identity Setup
 Make sure your Git CLI is identified with your own name and university/personal email:
@@ -70,7 +70,7 @@ In industry, you never commit directly to production `main`.
 
 ---
 
-## 📋 Part 2: Python Fundamentals Practice (`exercises.py`)
+## ðŸ“‹ Part 2: Python Fundamentals Practice (`exercises.py`)
 
 Open `exercises.py` and implement the 4 core tasks:
 
@@ -92,7 +92,7 @@ Open `exercises.py` and implement the 4 core tasks:
 
 ---
 
-## ✅ Run the Auto-Grader Script
+## âœ… Run the Auto-Grader Script
 Run the built-in verification script from inside the `week-01-git-engineering/` directory:
 ```bash
 python verify_submission.py
@@ -101,7 +101,7 @@ Keep working until you achieve **10/10 checks passed**!
 
 ---
 
-## 🚀 How to Submit on DSC Nexus
+## ðŸš€ How to Submit on DSC Nexus
 1. Stage, commit, and push your local `main` branch to your GitHub fork:
    ```bash
    git add .
@@ -110,5 +110,5 @@ Keep working until you achieve **10/10 checks passed**!
    ```
 2. Copy your fork's GitHub repository link:  
    `https://github.com/<your-username>/dsc-challenges-2026`
-3. Log into **DSC Nexus** ([dsc-nexus-app-production.up.railway.app](https://dsc-nexus-app-production.up.railway.app)), open **Challenges → Week 1**, paste your URL, and click **Submit sprint work**.
+3. Log into **DSC Nexus** ([dsc-nexus.onrender.com](https://dsc-nexus.onrender.com)), open **Challenges â†’ Week 1**, paste your URL, and click **Submit sprint work**.
 4. Your assigned pod mentor will review your submission and provide feedback.

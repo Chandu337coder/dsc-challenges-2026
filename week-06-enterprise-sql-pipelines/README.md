@@ -1,12 +1,12 @@
-# 🗄️ Week 6 Sprint Challenge: Enterprise SQL Pipelines & Odd Sem Final Showcase
+﻿# ðŸ—„ï¸ Week 6 Sprint Challenge: Enterprise SQL Pipelines & Odd Sem Final Showcase
 > **Track**: Credit Track (2nd Year) & Growth Track (1st Year)  
-> **Sprint Period**: Monday, December 21, 2026 – Sunday, December 27, 2026  
+> **Sprint Period**: Monday, December 21, 2026 â€“ Sunday, December 27, 2026  
 > **Deadline**: Sunday, December 27, 2026 @ 11:59 PM IST  
-> **Submission Platform**: [DSC Nexus](https://dsc-nexus-app-production.up.railway.app) (`/modules` → Week 6)
+> **Submission Platform**: [DSC Nexus](https://dsc-nexus.onrender.com) (`/modules` â†’ Week 6)
 
 ---
 
-## 🎯 Learning Objectives
+## ðŸŽ¯ Learning Objectives
 1. **Relational Data Modeling & Joins**: Execute multi-table inner and outer joins across normalized enterprise customer and transaction schemas.
 2. **Common Table Expressions (CTEs)**: Structure readable, modular SQL data transformations using `WITH cte_name AS (...)`.
 3. **Advanced Window Functions**: Implement running totals and partition ranking using `SUM(...) OVER (ORDER BY ... ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)` and `ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ...)`.
@@ -14,7 +14,7 @@
 
 ---
 
-## 📋 Hands-On Challenge Tasks
+## ðŸ“‹ Hands-On Challenge Tasks
 
 ### Task 1: Top Spending Customers (`query_top_spending_customers`)
 - Join `customers` and `orders` on `customer_id`.
@@ -43,7 +43,7 @@
 
 ---
 
-## 🛠️ How to Test Your Work
+## ðŸ› ï¸ How to Test Your Work
 
 ### Option A: Interactive Visual Self-Grader (Recommended)
 ```bash
@@ -58,7 +58,7 @@ pytest test_sql_pipeline.py -v
 
 ---
 
-## 🚀 How to Submit Your Odd Sem Capstone
+## ðŸš€ How to Submit Your Odd Sem Capstone
 
 ```bash
 # 1. Stage and commit your capstone work
@@ -69,12 +69,12 @@ git commit -m "feat(week06): complete enterprise SQL pipeline and capstone showc
 git push origin main
 
 # 3. Submit your GitHub repository URL on DSC Nexus
-# https://dsc-nexus-app-production.up.railway.app
+# https://dsc-nexus.onrender.com
 ```
 
 ---
 
-## 💡 Recommended Learning Sources
+## ðŸ’¡ Recommended Learning Sources
 - **Alex The Analyst**: [SQL for Data Analytics Full Course](https://www.youtube.com/watch?v=7mz73uXD9DA)
 - **Luke Barousse**: [SQL Window Functions Masterclass (PARTITION BY, DENSE_RANK)](https://www.youtube.com/watch?v=Ww71knvhQ-s)
 - **SQLite Official**: [Window Function Tutorial & Specifications](https://www.sqlite.org/windowfunctions.html)

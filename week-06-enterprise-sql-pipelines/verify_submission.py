@@ -1,7 +1,7 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-verify_submission.py — Automated Sprint Self-Grader for Week 6
-Data Science Club (DSC KLE) — KLE Technological University
+verify_submission.py â€” Automated Sprint Self-Grader for Week 6
+Data Science Club (DSC KLE) â€” KLE Technological University
 
 Run this script locally inside your week-06-enterprise-sql-pipelines/ folder:
     python verify_submission.py
@@ -110,7 +110,7 @@ def main():
             abs(df1.iloc[0]["total_spend"] - 9500.0) < 1e-2
         ):
             passed_checks += 1
-            print(f"  {C_GREEN}[PASS]{C_RESET} Top customer: {df1.iloc[0]['name']} (Total Spend: ₹{df1.iloc[0]['total_spend']:.2f}) verified!\n")
+            print(f"  {C_GREEN}[PASS]{C_RESET} Top customer: {df1.iloc[0]['name']} (Total Spend: â‚¹{df1.iloc[0]['total_spend']:.2f}) verified!\n")
         else:
             print(f"  {C_RED}[FAIL]{C_RESET} Output invalid or values incorrect. Got:\n{df1}\n")
     except NotImplementedError:
@@ -131,7 +131,7 @@ def main():
             abs(df2.iloc[-1]["running_revenue"] - 33550.0) < 1e-2
         ):
             passed_checks += 1
-            print(f"  {C_GREEN}[PASS]{C_RESET} Cumulative window function running revenue sums to ₹{df2.iloc[-1]['running_revenue']:.2f}!\n")
+            print(f"  {C_GREEN}[PASS]{C_RESET} Cumulative window function running revenue sums to â‚¹{df2.iloc[-1]['running_revenue']:.2f}!\n")
         else:
             print(f"  {C_RED}[FAIL]{C_RESET} Monthly running revenue values or window partition incorrect.\n")
     except NotImplementedError:
@@ -180,14 +180,14 @@ def main():
     print(f"{C_BOLD}{C_CYAN}----------------------------------------------------------------{C_RESET}")
 
     if passed_checks == total_checks:
-        print(f"\n{C_BOLD}{C_GREEN}🎓 CONGRATULATIONS! ALL CHECKS PASSED FOR WEEK 6! 🎓{C_RESET}")
+        print(f"\n{C_BOLD}{C_GREEN}ðŸŽ“ CONGRATULATIONS! ALL CHECKS PASSED FOR WEEK 6! ðŸŽ“{C_RESET}")
         print("You have completed the entire Odd Semester Data Science Curriculum!")
         print(f"\n{C_BOLD}Final steps to submit your capstone:{C_RESET}")
         print("  1. git add .")
         print('  2. git commit -m "feat(week06): complete enterprise SQL pipeline and capstone showcase"')
         print("  3. git push origin main")
         print("  4. Submit your GitHub fork URL on DSC Nexus:")
-        print("     https://dsc-nexus-app-production.up.railway.app (/modules -> Week 6)\n")
+        print("     https://dsc-nexus.onrender.com (/modules -> Week 6)\n")
     else:
         print(f"\n{C_YELLOW}[!] {total_checks - passed_checks} check(s) remaining.{C_RESET}")
         print("Complete the TODOs in sql_tasks.py and run 'python verify_submission.py' again.\n")
