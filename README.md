@@ -1,21 +1,25 @@
-# 🚀 Data Science Club (DSC KLE) — Sprint Challenges 2026
+﻿# ðŸš€ Data Science Club (DSC KLE) â€” Sprint Challenges 2026
 > **Official Monorepo Starter Template for Junior Recruits (1st-Year Growth Track & 2nd-Year Credit Track)**  
-> KLE Technological University, Hubballi • Lead: Sarosh Kumar • Faculty Coordinator: Prof. Sneha Madam
+> KLE Technological University, Hubballi â€¢ Lead: Sarosh Kumar â€¢ Faculty Coordinator: Prof. Sneha Madam
 
 ---
 
-## 📌 How This Repository Works
+## ðŸ“Œ How This Repository Works
 This single repository is your **Data Science Portfolio** for the entire semester. Instead of managing multiple separate repositories, each weekly sprint will live here in organized sprint folders:
 
 ```
 dsc-challenges-2026/
-├── week-01-git-engineering/        ← Sprint 1: Git/GitHub Engineering & Core Python Fundamentals
-└── (Upcoming weekly sprints are unlocked every Monday at 5:00 PM during lab sync)
+â”œâ”€â”€ week-01-git-engineering/          â† Sprint 1: Git/GitHub Engineering & Core Python Fundamentals
+â”œâ”€â”€ week-02-numpy-vectorization/      â† Sprint 2: High-Performance Vectorized Computing with NumPy
+â”œâ”€â”€ week-03-pandas-wrangling/         â† Sprint 3: Production Data Wrangling with Pandas at Scale
+â”œâ”€â”€ week-04-exam-buffer-office-hours/ â† Sprint 4: Minor-2 Academic Pause & Pod Office Hours (Buffer)
+â”œâ”€â”€ week-05-exploratory-data-analysis/â† Sprint 5: Analytical Storytelling & Advanced Exploratory Data Analysis
+â””â”€â”€ week-06-enterprise-sql-pipelines/ â† Sprint 6: Enterprise SQL Pipelines & Odd Sem Final Showcase
 ```
 
 ---
 
-## 🛠️ Step 1: One-Time Local Setup (Week 1)
+## ðŸ› ï¸ Step 1: One-Time Local Setup (Week 1)
 
 ### 1. Fork this Repository
 Click the **Fork** button (top-right of this GitHub page) to create a copy under your personal GitHub profile:  
@@ -52,7 +56,7 @@ pip install -r requirements.txt
 
 ---
 
-## ⚡ Weekly Workflow (Every Monday 5:00 PM)
+## âš¡ Weekly Workflow (Every Monday 5:00 PM)
 
 Whenever a new sprint is released on **DSC Nexus**:
 
@@ -72,11 +76,11 @@ Whenever a new sprint is released on **DSC Nexus**:
    git commit -m "feat(week01): complete project structure and metadata script"
    git push origin main
    ```
-6. **Submit your GitHub repo URL** on **DSC Nexus** (https://dsc-nexus-app-production.up.railway.app) before Sunday 11:59 PM.
+6. **Submit your GitHub repo URL** on **DSC Nexus** (https://dsc-nexus.onrender.com) before Sunday 11:59 PM.
 
 ---
 
-## 🛡️ Anti-Plagiarism & Authentic Learning Policy
+## ðŸ›¡ï¸ Anti-Plagiarism & Authentic Learning Policy
 - **LLM Assistance (ChatGPT, Claude, Copilot)**: You are welcome to use AI as a tutor to explain syntax and compiler errors. However, all submissions require:
   1. Passing local test assertions with your **unique student USN seed**.
   2. A verified **Git commit history** showing genuine progression (not a single bulk copy-paste commit).
